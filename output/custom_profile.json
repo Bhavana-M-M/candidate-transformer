@@ -1,0 +1,175 @@
+[
+  {
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@example.com"
+    ],
+    "skills": [],
+    "overall_confidence": 0.85,
+    "primary_email": "jane.doe@example.com"
+  },
+  {
+    "full_name": "John Smith",
+    "emails": [],
+    "skills": [],
+    "overall_confidence": 0.85
+  },
+  {
+    "full_name": "Unknown",
+    "emails": [
+      "missing.name@example.com"
+    ],
+    "skills": [],
+    "overall_confidence": 0.85,
+    "primary_email": "missing.name@example.com"
+  },
+  {
+    "full_name": "Priya Sharma",
+    "emails": [
+      "priya.sharma@example.com"
+    ],
+    "skills": [],
+    "overall_confidence": 0.85,
+    "primary_email": "priya.sharma@example.com"
+  },
+  {
+    "full_name": "The Octocat",
+    "emails": [],
+    "skills": [
+      {
+        "name": "CSS",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "HTML",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Ruby",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "overall_confidence": 0.7
+  },
+  {
+    "full_name": "Linus Torvalds",
+    "emails": [],
+    "skills": [
+      {
+        "name": "C",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Openscad",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "overall_confidence": 0.7
+  },
+  {
+    "full_name": "Chris Wanstrath",
+    "emails": [],
+    "skills": [
+      {
+        "name": "C",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "CSS",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Coffeescript",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Emacs Lisp",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "HTML",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Io",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Objective-C",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Php",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Ruby",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "overall_confidence": 0.7
+  }
+]

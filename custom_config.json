@@ -1,0 +1,17 @@
+{
+  "fields": [
+    "full_name",
+    "emails",
+    "skills",
+    "overall_confidence"
+  ],
+  "field_map": {
+    "primary_email": "emails[0]"
+  },
+  "normalize": {
+    "skills": "canonical"
+  },
+  "include_provenance": false,
+  "include_confidence": true,
+  "on_missing": "omit"
+}
