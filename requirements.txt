@@ -1,0 +1,5 @@
+pydantic==2.6.1
+requests==2.31.0
+phonenumbers==8.13.30
+python-dateutil==2.8.2
+pytest==7.4.4

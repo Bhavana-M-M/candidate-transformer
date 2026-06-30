@@ -1,0 +1,557 @@
+[
+  {
+    "candidate_id": "cand_6f01d7575375",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@example.com"
+    ],
+    "phones": [
+      "+14155552671"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Acme Corp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "direct"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "normalized_email"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "e164_normalized"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "title_direct"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "current_role_direct"
+      }
+    ],
+    "overall_confidence": 0.85,
+    "primary_email": "jane.doe@example.com",
+    "phone": "+14155552671"
+  },
+  {
+    "candidate_id": "cand_32ddaf65cc3a",
+    "full_name": "John Smith",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Product Manager",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Globex Inc",
+        "title": "Product Manager",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "direct"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "title_direct"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "current_role_direct"
+      }
+    ],
+    "overall_confidence": 0.85,
+    "primary_email": null,
+    "phone": null
+  },
+  {
+    "candidate_id": "cand_60c25dd06fb6",
+    "full_name": "Unknown",
+    "emails": [
+      "missing.name@example.com"
+    ],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "normalized_email"
+      }
+    ],
+    "overall_confidence": 0.85,
+    "primary_email": "missing.name@example.com",
+    "phone": null
+  },
+  {
+    "candidate_id": "cand_b811021a2f59",
+    "full_name": "Priya Sharma",
+    "emails": [
+      "priya.sharma@example.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Backend Engineer",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "DataWorks",
+        "title": "Backend Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "direct"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "normalized_email"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "e164_normalized"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "title_direct"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "current_role_direct"
+      }
+    ],
+    "overall_confidence": 0.85,
+    "primary_email": "priya.sharma@example.com",
+    "phone": "+919876543210"
+  },
+  {
+    "candidate_id": "cand_4e69048aaa4e",
+    "full_name": "The Octocat",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": "San Francisco",
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/octocat",
+      "portfolio": "https://github.blog",
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "CSS",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "HTML",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Ruby",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "github",
+        "method": "direct"
+      },
+      {
+        "field": "location",
+        "source": "github",
+        "method": "raw_passthrough"
+      },
+      {
+        "field": "links.github",
+        "source": "github",
+        "method": "direct"
+      },
+      {
+        "field": "links.portfolio",
+        "source": "github",
+        "method": "blog_field"
+      },
+      {
+        "field": "skills.CSS",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.HTML",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Ruby",
+        "source": "github",
+        "method": "repo_language_inferred"
+      }
+    ],
+    "overall_confidence": 0.7,
+    "primary_email": null,
+    "phone": null
+  },
+  {
+    "candidate_id": "cand_3c0439097761",
+    "full_name": "Linus Torvalds",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": "Portland",
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/torvalds",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "C",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Openscad",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "github",
+        "method": "direct"
+      },
+      {
+        "field": "location",
+        "source": "github",
+        "method": "raw_passthrough"
+      },
+      {
+        "field": "links.github",
+        "source": "github",
+        "method": "direct"
+      },
+      {
+        "field": "skills.C",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.C++",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Openscad",
+        "source": "github",
+        "method": "repo_language_inferred"
+      }
+    ],
+    "overall_confidence": 0.7,
+    "primary_email": null,
+    "phone": null
+  },
+  {
+    "candidate_id": "cand_35d414463d4f",
+    "full_name": "Chris Wanstrath",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/defunkt",
+      "portfolio": "http://chriswanstrath.com/",
+      "other": []
+    },
+    "headline": "🍔",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "C",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "CSS",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Coffeescript",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Emacs Lisp",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "HTML",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Io",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Objective-C",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Php",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Ruby",
+        "confidence": 0.7,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "github",
+        "method": "direct"
+      },
+      {
+        "field": "links.github",
+        "source": "github",
+        "method": "direct"
+      },
+      {
+        "field": "links.portfolio",
+        "source": "github",
+        "method": "blog_field"
+      },
+      {
+        "field": "headline",
+        "source": "github",
+        "method": "bio_direct"
+      },
+      {
+        "field": "skills.C",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.CSS",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Coffeescript",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Emacs Lisp",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.HTML",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Io",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.JavaScript",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Objective-C",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Php",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Python",
+        "source": "github",
+        "method": "repo_language_inferred"
+      },
+      {
+        "field": "skills.Ruby",
+        "source": "github",
+        "method": "repo_language_inferred"
+      }
+    ],
+    "overall_confidence": 0.7,
+    "primary_email": null,
+    "phone": null
+  }
+]

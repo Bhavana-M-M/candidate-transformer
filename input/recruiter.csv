@@ -1,0 +1,5 @@
+name,email,phone,current_company,title
+Jane Doe,jane.doe@example.com,+1 415-555-2671,Acme Corp,Senior Software Engineer
+John Smith,john.smith@example,(555) 123-4567,Globex Inc,Product Manager
+,missing.name@example.com,123,,
+Priya Sharma,priya.sharma@example.com,+91 98765 43210,DataWorks,Backend Engineer
